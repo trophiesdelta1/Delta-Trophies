@@ -1,7 +1,7 @@
 export const SITE_URL = "https://www.deltatrophies.com";
 export const SITE_NAME = "Delta Industries";
 export const DEFAULT_SOCIAL_IMAGE =
-  "https://res.cloudinary.com/gufssbcd/image/upload/c_fill,f_auto,q_auto:best,w_1200,h_630/v1788566868/deltatrophies/gallery/factory/AA%20Welcome.jpg";
+  "https://res.cloudinary.com/dliriew7z/image/upload/c_fill,f_auto,q_auto:best,w_1200,h_630/v1798626510/deltatrophies/gallery/factory/AA%20Welcome.jpg";
 
 export const STATIC_PAGE_SEO = {
   "": {

@@ -2,10 +2,10 @@ import { splitAccessories } from "./splitAccessories";
 
 const FALLBACK_CATALOGUE_URL = "/catalogue.json";
 const DEFAULT_REMOTE_CATALOGUE_URL =
-  "https://res.cloudinary.com/gufssbcd/raw/upload/deltatrophies/catalog/catalogue.json";
+  "https://res.cloudinary.com/dliriew7z/raw/upload/deltatrophies/catalog/catalogue.json";
 const REMOTE_CATALOGUE_URL =
   import.meta.env.VITE_CATALOGUE_URL || DEFAULT_REMOTE_CATALOGUE_URL;
-const CACHE_KEY = "delta-public-catalogue-v1";
+const CACHE_KEY = "delta-public-catalogue-v2";
 
 const listeners = new Set();
 let currentCatalogue = readCachedCatalogue();

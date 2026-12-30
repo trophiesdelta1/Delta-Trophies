@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 
 const DEFAULT_CATALOGUE_URL =
-  "https://res.cloudinary.com/gufssbcd/raw/upload/deltatrophies/catalog/catalogue.json";
+  "https://res.cloudinary.com/dliriew7z/raw/upload/deltatrophies/catalog/catalogue.json";
 const catalogueCandidates = [
   path.join(process.cwd(), "dist", "catalogue.json"),
   path.join(process.cwd(), "frontend", "dist", "catalogue.json"),

@@ -6,7 +6,7 @@ const founders = [
     name: "Gurdeep Singh",
     role: "Founder",
     image:
-      "https://res.cloudinary.com/gufssbcd/image/upload/v1788566962/deltatrophies/founders/founder_male_1.jpg",
+      "https://res.cloudinary.com/dliriew7z/image/upload/v1798626553/deltatrophies/founders/founder_male_1.jpg",
     slogan:
       "Excellence is not a destination — it is the standard we set every single day.",
     bio: "Since founding Delta Industries in 1998, Gurdeep Singh has guided its growth as a trophy and awards manufacturer serving customers from Jalandhar, Punjab.",

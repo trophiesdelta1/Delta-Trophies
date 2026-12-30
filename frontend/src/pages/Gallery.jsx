@@ -5,32 +5,32 @@ import ProtectedImage from "../components/ProtectedImage";
 import { getWatermarkedImageUrl } from "../utils/getImageUrl";
 
 const factoryImages = [
-  "https://res.cloudinary.com/gufssbcd/image/upload/v1788566868/deltatrophies/gallery/factory/AA%20Welcome.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/v1788566872/deltatrophies/gallery/factory/Video%20Short%201.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/v1788566874/deltatrophies/gallery/factory/Video%20Short%202.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/v1788566877/deltatrophies/gallery/factory/Video%20Short%203.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/v1788566880/deltatrophies/gallery/factory/Video%20Short%204.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/v1788566882/deltatrophies/gallery/factory/Video%20Short%205.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/v1788566885/deltatrophies/gallery/factory/Video%20Short%206.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/v1798626510/deltatrophies/gallery/factory/AA%20Welcome.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/v1798626512/deltatrophies/gallery/factory/Video%20Short%201.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/v1798626513/deltatrophies/gallery/factory/Video%20Short%202.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/v1798626515/deltatrophies/gallery/factory/Video%20Short%203.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/v1798626516/deltatrophies/gallery/factory/Video%20Short%204.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/v1798626515/deltatrophies/gallery/factory/Video%20Short%205.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/v1798626516/deltatrophies/gallery/factory/Video%20Short%206.jpg",
 ];
 
 const annualMeetImages = [
-  "https://res.cloudinary.com/gufssbcd/image/upload/w_800,q_auto,f_auto/v1788566890/deltatrophies/gallery/annual-meet/0E1A9266.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/w_800,q_auto,f_auto/v1788566896/deltatrophies/gallery/annual-meet/0E1A9286.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/w_800,q_auto,f_auto/v1788566904/deltatrophies/gallery/annual-meet/0E1A9343.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/w_800,q_auto,f_auto/v1788566910/deltatrophies/gallery/annual-meet/0E1A9346.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/w_800,q_auto,f_auto/v1788566917/deltatrophies/gallery/annual-meet/0E1A9459.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/w_800,q_auto,f_auto/v1788566924/deltatrophies/gallery/annual-meet/0E1A9597.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/w_800,q_auto,f_auto/v1788566931/deltatrophies/gallery/annual-meet/0E1A9599.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/w_800,q_auto,f_auto/v1798626542/deltatrophies/gallery/annual-meet/0E1A9266.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/w_800,q_auto,f_auto/v1798626523/deltatrophies/gallery/annual-meet/0E1A9286.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/w_800,q_auto,f_auto/v1798626531/deltatrophies/gallery/annual-meet/0E1A9343.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/w_800,q_auto,f_auto/v1798626542/deltatrophies/gallery/annual-meet/0E1A9346.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/w_800,q_auto,f_auto/v1798626537/deltatrophies/gallery/annual-meet/0E1A9459.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/w_800,q_auto,f_auto/v1798626553/deltatrophies/gallery/annual-meet/0E1A9597.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/w_800,q_auto,f_auto/v1798626532/deltatrophies/gallery/annual-meet/0E1A9599.jpg",
 ];
 
 const exhibitionImages = [
-  "https://res.cloudinary.com/gufssbcd/image/upload/w_800,q_auto,f_auto/v1788566936/deltatrophies/gallery/exhibition/DSC_7678.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/w_800,q_auto,f_auto/v1788566941/deltatrophies/gallery/exhibition/DSC_7728.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/w_800,q_auto,f_auto/v1788566945/deltatrophies/gallery/exhibition/DSC_7758.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/w_800,q_auto,f_auto/v1788566949/deltatrophies/gallery/exhibition/DSC_7859.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/w_800,q_auto,f_auto/v1788566954/deltatrophies/gallery/exhibition/DSC_7880.jpg",
-  "https://res.cloudinary.com/gufssbcd/image/upload/w_800,q_auto,f_auto/v1788566957/deltatrophies/gallery/exhibition/IMG-20250325-WA0006.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/w_800,q_auto,f_auto/v1798626545/deltatrophies/gallery/exhibition/DSC_7678.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/w_800,q_auto,f_auto/v1798626543/deltatrophies/gallery/exhibition/DSC_7728.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/w_800,q_auto,f_auto/v1798626553/deltatrophies/gallery/exhibition/DSC_7758.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/w_800,q_auto,f_auto/v1798626556/deltatrophies/gallery/exhibition/DSC_7859.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/w_800,q_auto,f_auto/v1798626560/deltatrophies/gallery/exhibition/DSC_7880.jpg",
+  "https://res.cloudinary.com/dliriew7z/image/upload/w_800,q_auto,f_auto/v1798626546/deltatrophies/gallery/exhibition/IMG-20250325-WA0006.jpg",
 ];
 
 const videos = [

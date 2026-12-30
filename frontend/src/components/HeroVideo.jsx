@@ -3,11 +3,11 @@ import { useEffect, useRef, useState } from "react";
 // Browser-compatible H.264 encodes of the joined footage, at its original timing and 60 FPS.
 const HERO_VIDEOS = {
   mobile:
-    "https://res.cloudinary.com/gufssbcd/video/upload/v1791275520/deltatrophies/hero/hero-web-720p60-h264-sdr.mp4",
+    "https://res.cloudinary.com/dliriew7z/video/upload/v1798626127/deltatrophies/hero/hero-video.mp4",
   standard:
-    "https://res.cloudinary.com/gufssbcd/video/upload/v1791275452/deltatrophies/hero/hero-web-1080p60-h264-sdr.mp4",
+    "https://res.cloudinary.com/dliriew7z/video/upload/v1798626127/deltatrophies/hero/hero-video.mp4",
   large:
-    "https://res.cloudinary.com/gufssbcd/video/upload/v1791275321/deltatrophies/hero/hero-web-1440p60-h264-sdr.mp4",
+    "https://res.cloudinary.com/dliriew7z/video/upload/v1798626127/deltatrophies/hero/hero-video.mp4",
 };
 
 function HeroVideo() {

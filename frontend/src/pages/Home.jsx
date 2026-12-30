@@ -325,7 +325,7 @@ function Home() {
                 name: "Gurdeep Singh",
                 role: "Founder",
                 image:
-                  "https://res.cloudinary.com/gufssbcd/image/upload/v1788566962/deltatrophies/founders/founder_male_1.jpg",
+                  "https://res.cloudinary.com/dliriew7z/image/upload/v1798626553/deltatrophies/founders/founder_male_1.jpg",
                 slogan:
                   "Excellence is not a destination — it is the standard we set every single day.",
               },
@@ -333,7 +333,7 @@ function Home() {
                 name: "Satwinder Kaur Bedi",
                 role: "Co-Founder",
                 image:
-                  "https://res.cloudinary.com/gufssbcd/image/upload/v1788566959/deltatrophies/founders/founder_female_1.jpg",
+                  "https://res.cloudinary.com/dliriew7z/image/upload/v1798626550/deltatrophies/founders/founder_female_1.jpg",
                 slogan:
                   "Behind every trophy is a story of perseverance — we are here to tell that story.",
               },

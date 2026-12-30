@@ -14,7 +14,7 @@ const distributors = [
     city: "Jalandhar",
     state: "Punjab",
     image:
-      "https://res.cloudinary.com/gufssbcd/image/upload/deltatrophies/distributors/jbeez-shop.jpg",
+      "https://res.cloudinary.com/dliriew7z/image/upload/v1798626509/deltatrophies/distributors/jbeez-shop.webp",
   },
   {
     id: 2,
@@ -26,7 +26,7 @@ const distributors = [
     city: "Amritsar",
     state: "Punjab",
     image:
-      "https://res.cloudinary.com/gufssbcd/image/upload/deltatrophies/distributors/trophy-planet.jpg",
+      "https://res.cloudinary.com/dliriew7z/image/upload/v1798626509/deltatrophies/distributors/trophy-planet.webp",
   },
   {
     id: 3,
@@ -38,7 +38,7 @@ const distributors = [
     city: "Ludhiana",
     state: "Punjab",
     image:
-      "https://res.cloudinary.com/gufssbcd/image/upload/deltatrophies/distributors/supreme-trophies.jpg",
+      "https://res.cloudinary.com/dliriew7z/image/upload/v1798626510/deltatrophies/distributors/supreme-trophies.webp",
   },
   {
     id: 5,
@@ -50,7 +50,7 @@ const distributors = [
     city: "New Delhi",
     state: "Delhi",
     image:
-      "https://res.cloudinary.com/gufssbcd/image/upload/deltatrophies/distributors/sunny-delhi.jpg",
+      "https://res.cloudinary.com/dliriew7z/image/upload/v1798626510/deltatrophies/distributors/sunny-delhi.webp",
   },
   {
     id: 8,
@@ -62,7 +62,7 @@ const distributors = [
     city: "Sri Ganganagar",
     state: "Rajasthan",
     image:
-      "https://res.cloudinary.com/gufssbcd/image/upload/deltatrophies/distributors/Ganpati-dealer.jpg",
+      "https://res.cloudinary.com/dliriew7z/image/upload/v1798626511/deltatrophies/distributors/Ganpati-dealer.jpg",
   },
 ];
 
