@@ -2,11 +2,33 @@ import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import API from "../../api/axios";
 
+async function fetchAllLeads(signal) {
+  const leads = new Map();
+  let page = 1;
+  let pagination;
+  do {
+    const { data } = await API.get("/inquiries/leads", {
+      params: { page, limit: 100 },
+      signal,
+    });
+    pagination = data.pagination;
+    if (pagination.page !== page) throw new Error("Unexpected leads page");
+    for (const lead of data.leads) leads.set(lead.id, lead);
+    page += 1;
+  } while (page <= pagination.pages);
+
+  if (leads.size !== pagination.total) {
+    throw new Error("Lead count changed during loading");
+  }
+  return Array.from(leads.values());
+}
+
 function Leads() {
   const [leads, setLeads] = useState([]);
   const [inquiries, setInquiries] = useState([]);
   const [activeTab, setActiveTab] = useState("leads");
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState({ leads: true, inquiries: true });
+  const [loadErrors, setLoadErrors] = useState({});
   const [busyEntry, setBusyEntry] = useState(null);
   const [actionError, setActionError] = useState("");
 
@@ -76,21 +98,25 @@ function Leads() {
 
   useEffect(() => {
     const controller = new AbortController();
-    const fetchData = async () => {
+    const load = async (kind, request, setItems) => {
       try {
-        const [leadsRes, inquiriesRes] = await Promise.all([
-          API.get("/inquiries/leads", { signal: controller.signal }),
-          API.get("/inquiries/all", { signal: controller.signal }),
-        ]);
-        setLeads(leadsRes.data.leads);
-        setInquiries(inquiriesRes.data.inquiries);
-      } catch (error) {
-        if (error.code !== "ERR_CANCELED") console.error(error);
+        const items = await request();
+        if (!controller.signal.aborted) setItems(items);
+      } catch {
+        if (!controller.signal.aborted) {
+          setLoadErrors((errors) => ({ ...errors, [kind]: true }));
+        }
       } finally {
-        if (!controller.signal.aborted) setLoading(false);
+        if (!controller.signal.aborted) {
+          setLoading((current) => ({ ...current, [kind]: false }));
+        }
       }
     };
-    void fetchData();
+    void load("leads", () => fetchAllLeads(controller.signal), setLeads);
+    void load("inquiries", async () => {
+      const { data } = await API.get("/inquiries/all", { signal: controller.signal });
+      return data.inquiries;
+    }, setInquiries);
     return () => controller.abort();
   }, []);
 
@@ -119,7 +145,7 @@ function Leads() {
                 : "text-white/50"
             }`}
           >
-            Leads ({leads.length})
+            Leads {!loading.leads && !loadErrors.leads && `(${leads.length})`}
           </button>
           <button
             onClick={() => setActiveTab("inquiries")}
@@ -129,7 +155,7 @@ function Leads() {
                 : "text-white/50"
             }`}
           >
-            Product Inquiries ({inquiries.length})
+            Product Inquiries {!loading.inquiries && !loadErrors.inquiries && `(${inquiries.length})`}
           </button>
         </div>
 
@@ -139,8 +165,12 @@ function Leads() {
           </p>
         )}
 
-        {loading ? (
+        {loading[activeTab] ? (
           <p className="text-white/30">Loading...</p>
+        ) : loadErrors[activeTab] ? (
+          <p role="alert" className="text-red-400">
+            Could not load {activeTab}. Please refresh the page to try again.
+          </p>
         ) : activeTab === "leads" ? (
           <div className="overflow-x-auto border border-gold/20">
             <table className="w-full">
